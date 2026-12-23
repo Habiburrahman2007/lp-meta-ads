@@ -14,12 +14,6 @@ function cloudinarySrc(originalUrl, width) {
   }
 }
 
-const TechBadge = ({ children }) => (
-  <span className="px-3 py-1.5 bg-black/5 font-mono text-[10px] md:text-xs font-bold uppercase tracking-[0.12em] md:tracking-[0.16em] text-black/80">
-    {children}
-  </span>
-);
-
 export default function ProjectCaseLayout({
   project,
   onClose,
@@ -174,22 +168,6 @@ export default function ProjectCaseLayout({
                 </div>
               )}
             </div>
-          </div>
-
-          {/* Tech Stack below both */}
-          <div className="mt-12 lg:mt-16 border-t border-black/10 pt-12 lg:pt-16">
-            {project.stack && project.stack.length > 0 && (
-              <div>
-                <h2 className="text-xs font-mono font-bold uppercase tracking-[0.12em] md:tracking-[0.16em] text-black/40 mb-6 flex items-center gap-3">
-                  <span className="w-6 h-[1px] bg-black/20" /> Teknologi
-                </h2>
-                <div className="flex flex-wrap gap-2">
-                  {project.stack.map((stack) => (
-                    <TechBadge key={stack}>{stack}</TechBadge>
-                  ))}
-                </div>
-              </div>
-            )}
           </div>
         </section>
       </div>

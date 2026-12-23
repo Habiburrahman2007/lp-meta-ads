@@ -6,7 +6,6 @@ export const project = {
   heroImg: "/projects/homestay_in_jogja.webp",
   tagline: "Situs web yang menampilkan homestay nyaman di Yogyakarta untuk wisatawan dan keluarga. Situs ini menonjolkan suasana seperti di rumah, fasilitas modern, serta akses mudah ke Malioboro, Kraton, Alun-Alun, dan Stasiun Tugu.",
   year: "2025",
-  stack: [],
   features: [
     "Tampilan homestay: memperkenalkan unit akomodasi yang tersedia dan suasananya yang nyaman seperti di rumah.",
     "Informasi fasilitas: menampilkan fasilitas modern yang dapat digunakan tamu.",

@@ -2,9 +2,9 @@ import { lazy } from "react";
 import { PROJECT_META_BY_SLUG } from "../data/projectMeta";
 
 const PROJECT_DETAIL_COMPONENTS = {
-  "bali-evisa-indonesia": lazy(() => import("./BaliEvisaDetail")),
-  "hifdz-tracker": lazy(() => import("./HifdzTrackerDetail")),
   "homestay-in-jogja": lazy(() => import("./HomestayInJogjaDetail")),
+  "laras-house": lazy(() => import("./LarasHouseDetail")),
+  "elevate-english": lazy(() => import("./ElevateEnglishDetail")),
 };
 
 export function getProjectRouteConfig(slug) {
